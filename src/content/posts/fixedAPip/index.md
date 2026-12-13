@@ -119,7 +119,7 @@ android.net.ip.IpServer
 ```mermaid
 flowchart TD
     A[SoftApHelper] --> B[Xposed Hook]
-    B --> C[`拦截 getRandomWifiIPv4Address()`]
+    B --> C["`拦截 getRandomWifiIPv4Address()`"]
     C --> D[直接返回固定地址]
 ```
 ### ②Android 11
@@ -140,7 +140,7 @@ mInterfaceType == TETHERING_WIFI
 Hook流程大致如下：
 ```mermaid
 flowchart TD
-    A[`requestIpv4Address()`] --> B[是否 mInterfaceType == TETHERING_WIFI]
+    A["`requestIpv4Address()`"] --> B[是否 mInterfaceType == TETHERING_WIFI]
     B -->|是| C[调用栈里面是否有 configureIPv4？]
     C -->|是| D[替换地址]
 ```

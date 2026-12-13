@@ -11,6 +11,12 @@
 		"avatarUrl": "https://avatars.githubusercontent.com/u/176757936?v=4",
 		"license": "MIT"
 	},
+	"gjmjimmy/onscriptershiki": {
+		"description": "OnscripterYuri二开，主要修复web端bug、优化web端体验",
+		"language": "C++",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/176757936?v=4",
+		"license": "GPL-2.0"
+	},
 	"requindr/tsukiweb-public": {
 		"description": "Porting Tsukihime to the web to make it accessible on different devices with QoL improvements",
 		"language": "KerboScript",
